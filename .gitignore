@@ -1,0 +1,22 @@
+# git에 올리지 않을 파일 목록. 비밀값 유출과 쓸데없는 파일 커밋을 막으려고 둠.
+
+# Python이 자동으로 만드는 컴파일 캐시. 실행할 때마다 다시 생기므로 저장소에 둘 이유가 없음
+__pycache__/
+# pytest가 만드는 실행 기록 캐시. 위와 같은 이유
+.pytest_cache/
+# 환경변수를 모아 두는 파일을 혹시 만들더라도 절대 올라가지 않게(비밀값 보호)
+.env
+# Oracle Wallet은 zip으로 내려받음. 실수로 프로젝트 폴더에 복사해도 올라가지 않게 이중 방어
+*.zip
+wallet*/
+# Sysmon 로그 파일. 내 PC 활동 기록이라 개인정보가 들어 있고 용량도 큼
+*.evtx
+# 저장소가 Public(포트폴리오)이라 방어의 빈틈을 알려 주는 파일은 올리지 않음
+# ASR 예외 목록 = Defender가 검사하지 않는 프로그램 → 공개되면 공격자가 숨을 곳을 알려 주는 셈. 형식은 *.example.txt로만 공개
+config/asr_exclusions.txt
+# Defender 설정 백업·감사 리포트·알림 기록: 내 PC의 방어 상태와 사용 프로그램이 드러남
+defense_backup_*.json
+asr_audit_*.csv
+alerts.jsonl
+# 설계·계획 문서는 작업용 메모라 저장소에 올리지 않음(내 PC 환경·개인 결정이 많이 담겨 있음). 내 PC에만 보관
+docs/

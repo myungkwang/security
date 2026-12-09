@@ -1,0 +1,140 @@
+{
+  "query_status": "ok",
+  "data": [
+    {
+      "id": "2085706",
+      "ioc": "bad.example.com",
+      "threat_type": "botnet_cc",
+      "threat_type_desc": "Indicator that identifies a botnet command&control server (C&C)",
+      "ioc_type": "domain",
+      "ioc_type_desc": "Domain that is used for botnet Command&control (C&C)",
+      "malware": "win.vidar",
+      "malware_printable": "Vidar",
+      "malware_alias": null,
+      "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar",
+      "confidence_level": 100,
+      "is_compromised": true,
+      "first_seen": "2026-12-09 07:05:35 UTC",
+      "last_seen": "2026-12-09 07:20:34 UTC",
+      "reference": null,
+      "reporter": "example_reporter",
+      "tags": [
+        "Vidar"
+      ]
+    },
+    {
+      "id": "2085702",
+      "ioc": "192.0.2.10:8787",
+      "threat_type": "botnet_cc",
+      "threat_type_desc": "Indicator that identifies a botnet command&control server (C&C)",
+      "ioc_type": "ip:port",
+      "ioc_type_desc": "ip:port combination that is used for botnet Command&control (C&C)",
+      "malware": "win.cobalt_strike",
+      "malware_printable": "Cobalt Strike",
+      "malware_alias": "Agentemis,BEACON,CobaltStrike,cobeacon",
+      "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike",
+      "confidence_level": 100,
+      "is_compromised": true,
+      "first_seen": "2026-12-09 07:05:09 UTC",
+      "last_seen": null,
+      "reference": null,
+      "reporter": "example_reporter",
+      "tags": [
+        "CobaltStrike"
+      ]
+    },
+    {
+      "id": "2085695",
+      "ioc": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "threat_type": "payload",
+      "threat_type_desc": "Indicator that identifies a malware sample (payload)",
+      "ioc_type": "sha256_hash",
+      "ioc_type_desc": "SHA256 hash of a malware sample (payload)",
+      "malware": "win.satacom",
+      "malware_printable": "Satacom",
+      "malware_alias": "CurlyGate,LegionLoader,RobotDropper",
+      "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.satacom",
+      "confidence_level": 100,
+      "is_compromised": false,
+      "first_seen": "2026-12-09 06:51:20 UTC",
+      "last_seen": null,
+      "reference": null,
+      "reporter": "example_reporter",
+      "tags": [
+        "browser-extension",
+        "ClickFix",
+        "LegionLoader",
+        "ps1",
+        "Satacom"
+      ]
+    },
+    {
+      "id": "2085690",
+      "ioc": "https://bad.example.net/logs.php",
+      "threat_type": "botnet_cc",
+      "threat_type_desc": "Indicator that identifies a botnet command&control server (C&C)",
+      "ioc_type": "url",
+      "ioc_type_desc": "URL that is used for botnet Command&control (C&C)",
+      "malware": "win.satacom",
+      "malware_printable": "Satacom",
+      "malware_alias": "CurlyGate,LegionLoader,RobotDropper",
+      "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.satacom",
+      "confidence_level": 100,
+      "is_compromised": false,
+      "first_seen": "2026-12-09 06:51:18 UTC",
+      "last_seen": null,
+      "reference": null,
+      "reporter": "example_reporter",
+      "tags": [
+        "browser-extension",
+        "EXFILTRATION",
+        "LegionLoader",
+        "Satacom",
+        "Webinject"
+      ]
+    },
+    {
+      "id": "2084614",
+      "ioc": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "threat_type": "payload",
+      "threat_type_desc": "Indicator that identifies a malware sample (payload)",
+      "ioc_type": "md5_hash",
+      "ioc_type_desc": "MD5 hash of a malware sample (payload)",
+      "malware": "apk.furball",
+      "malware_printable": "FurBall",
+      "malware_alias": null,
+      "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/apk.furball",
+      "confidence_level": 100,
+      "is_compromised": false,
+      "first_seen": "2026-12-09 01:58:20 UTC",
+      "last_seen": null,
+      "reference": "https://example.org/research",
+      "reporter": "example_reporter",
+      "tags": [
+        "Android",
+        "APT-C-50",
+        "FurBall",
+        "PrivaraUnmask"
+      ]
+    },
+    {
+      "id": "2083841",
+      "ioc": "cccccccccccccccccccccccccccccccccccccccc",
+      "threat_type": "payload",
+      "threat_type_desc": "Indicator that identifies a malware sample (payload)",
+      "ioc_type": "sha1_hash",
+      "ioc_type_desc": "SHA1 hash of a malware sample (payload)",
+      "malware": "win.zstealer",
+      "malware_printable": "ZStealer",
+      "malware_alias": "Z*Stealer",
+      "malware_malpedia": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer",
+      "confidence_level": 95,
+      "is_compromised": false,
+      "first_seen": "2026-12-08 15:33:36 UTC",
+      "last_seen": null,
+      "reference": null,
+      "reporter": "example_reporter",
+      "tags": null
+    }
+  ]
+}
