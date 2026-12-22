@@ -1,0 +1,27 @@
+
+
+<rss version="2.0">
+<channel>
+	<title>
+		<![CDATA[보호나라>알림마당>보안공지]]>
+	</title>
+	<link>https://www.boho.or.kr/</link>
+	<description>
+		<![CDATA[보호나라>알림마당>보안공지]]>
+	</description>
+	<language>ko-kr</language>
+
+	<item>
+		<title><![CDATA[ Oracle 제품 보안 업데이트 권고 ]]></title>
+		<link><![CDATA[ https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73329 ]]></link>
+		<pubDate><![CDATA[ 2026-12-16 ]]></pubDate>
+		<guid isPermaLink="false">https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=&amp;nttId=73329</guid>
+	</item>
+<item>
+		<title><![CDATA[ IIS NET 취약점 보안점검 권고 ]]></title>
+		<link><![CDATA[ https://www.boho.or.kr/kr/bbs/view.do?searchCnd=&bbsId=B0000133&searchWrd=&menuNo=205020&pageIndex=1&categoryCode=&nttId=73328 ]]></link>
+		<pubDate><![CDATA[ 2026-12-16 ]]></pubDate>
+		<guid isPermaLink="false">https://www.boho.or.kr/kr/bbs/view.do?bbsId=B0000133&amp;menuNo=&amp;nttId=73328</guid>
+	</item>
+</channel>
+</rss>
